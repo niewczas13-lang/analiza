@@ -1,0 +1,32 @@
+.zakladki {
+  display: flex;
+  justify-content: center;
+  gap: .25rem;
+  margin: 0;
+  padding: .35rem .75rem 0;
+  background: #e6eee9;
+  border-bottom: 1px solid #b7c8bf;
+  font: 600 .95rem/1.4 "Segoe UI", Arial, sans-serif;
+}
+
+.zakladki a {
+  margin: 0;
+  padding: .6rem 1rem;
+  color: #214e41;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.zakladki a[aria-current="page"] {
+  color: #12392e;
+  background: #f7faf6;
+  border-bottom-color: #186452;
+  border-radius: .35rem .35rem 0 0;
+}
+
+.zakladki a:hover { text-decoration: underline; }
+.zakladki a:focus-visible { outline: 2px solid #186452; outline-offset: -2px; }
+
+@media print {
+  .zakladki { display: none; }
+}
